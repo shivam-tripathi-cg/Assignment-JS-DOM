@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 4 — Live Character Counter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+        input {
+            width: 320px;
+            padding: 10px;
+            font-size: 16px;
+        }
+        p {
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" id="textInput" placeholder="Type something here...">
+    <p id="counter">Characters: 0</p>
+
+    <script>
+        const textInput = document.getElementById("textInput");
+        const counter = document.getElementById("counter");
+
+        textInput.addEventListener("input", function() {
+            const len = textInput.value.length;
+            counter.innerHTML = "Characters: " + len;
+            if (len > 40) {
+                counter.style.color = "red";
+            } else {
+                counter.style.color = "black";
+            }
+        });
+    </script>
+</body>
+</html>

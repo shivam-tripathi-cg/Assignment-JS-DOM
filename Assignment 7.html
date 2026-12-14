@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 7 — Counter App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            text-align: center;
+        }
+        #count {
+            font-size: 48px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        button {
+            padding: 10px 18px;
+            font-size: 16px;
+            margin: 0 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="count">0</div>
+    <button id="decBtn">Decrease</button>
+    <button id="resetBtn">Reset</button>
+    <button id="incBtn">Increase</button>
+
+    <script>
+        let count = 0;
+        const countEl = document.getElementById("count");
+
+        function updateDisplay() {
+            countEl.innerHTML = count;
+            if (count > 0) {
+                countEl.style.color = "green";
+            } else if (count < 0) {
+                countEl.style.color = "red";
+            } else {
+                countEl.style.color = "black";
+            }
+        }
+
+        document.getElementById("incBtn").addEventListener("click", function() {
+            count++;
+            updateDisplay();
+        });
+
+        document.getElementById("decBtn").addEventListener("click", function() {
+            count--;
+            updateDisplay();
+        });
+
+        document.getElementById("resetBtn").addEventListener("click", function() {
+            count = 0;
+            updateDisplay();
+        });
+    </script>
+</body>
+</html>

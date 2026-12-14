@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 13 — Insert Text into Empty Div</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+        #emptyDiv {
+            min-height: 40px;
+            padding: 12px;
+            border: 1px dashed #888;
+            margin-bottom: 15px;
+            font-size: 18px;
+            color: #2e7d32;
+        }
+        button {
+            padding: 10px 18px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="emptyDiv"></div>
+    <button id="loadBtn">Load Content</button>
+
+    <script>
+        document.getElementById("loadBtn").addEventListener("click", function() {
+            document.getElementById("emptyDiv").innerHTML = "Content loaded successfully";
+        });
+    </script>
+</body>
+</html>

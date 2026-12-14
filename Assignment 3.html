@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 3 — Toggle Text and Color</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+        #box {
+            width: 280px;
+            padding: 25px;
+            background-color: #ffeaa7;
+            border: 2px solid #fdcb6e;
+            border-radius: 8px;
+            font-size: 18px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        button {
+            padding: 10px 18px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">State A: Morning Mode</div>
+    <button id="toggleBtn">Toggle Box</button>
+
+    <script>
+        let isStateA = true;
+        document.getElementById("toggleBtn").addEventListener("click", function() {
+            const box = document.getElementById("box");
+            if (isStateA) {
+                box.innerHTML = "State B: Night Mode";
+                box.style.backgroundColor = "#74b9ff";
+            } else {
+                box.innerHTML = "State A: Morning Mode";
+                box.style.backgroundColor = "#ffeaa7";
+            }
+            isStateA = !isStateA;
+        });
+    </script>
+</body>
+</html>

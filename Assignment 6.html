@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 6 — Keyboard Color Changer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+        #colorBox {
+            width: 250px;
+            height: 250px;
+            background-color: #3498db;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div id="colorBox">Press Spacebar</div>
+
+    <script>
+        document.addEventListener("keydown", function(event) {
+            if (event.code === "Space") {
+                event.preventDefault();
+                const randomColor = "#" + Math.floor(Math.random() * 16777215).toString(16).padStart(6, "0");
+                document.getElementById("colorBox").style.backgroundColor = randomColor;
+            }
+        });
+    </script>
+</body>
+</html>

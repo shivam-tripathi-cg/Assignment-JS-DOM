@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 11 — Change Text on Click</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+        p {
+            font-size: 18px;
+        }
+        button {
+            padding: 10px 18px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <p id="text">Click the button</p>
+    <button id="clickBtn">Click Me</button>
+
+    <script>
+        document.getElementById("clickBtn").addEventListener("click", function() {
+            document.getElementById("text").innerHTML = "Button was clicked!";
+        });
+    </script>
+</body>
+</html>
